@@ -52,24 +52,6 @@ O agente consultará automaticamente a base de conhecimento e retornará uma res
 
 ---
 
-# 🏗️ Arquitetura da solução
-
-```text
-                    👤 Usuário
-                         │
-                         ▼
-        🤖 Amazon Bedrock Agent
-                         │
-                         ▼
-      📚 Amazon Bedrock Knowledge Base
-                         │
-                         ▼
-              ☁️ Amazon S3
-                         │
-        ┌────────────────┼────────────────┐
-        │                │                │
-       📄 PDF          📝 DOCX         📋 TXT / MD
-```
 
 ---
 
