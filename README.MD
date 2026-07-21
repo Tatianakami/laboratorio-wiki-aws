@@ -14,12 +14,11 @@ A solução permite que usuários realizem perguntas em linguagem natural e rece
 
 
 
-## 🏗️ Arquitetura da Solução
 
 ## 🏗️ Arquitetura da Solução
 
 <p align="center">
-    <img src="assets/arquitetura-solucao.png" width="75%">
+    <img src="assets/arquiteturasolucao.png" width="75%">
 </p>
 
 ---
